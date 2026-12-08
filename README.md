@@ -4,7 +4,7 @@
 
 ### Hello!
 
-- I am currently a final-year Ph.D. candidate at Shanghai Jiao Tong University and Shanghai AI Laboratory.
+- I am currently a final-year Ph.D. candidate at Shanghai Jiao Tong University.
 - My research interests include multimodal learning, coding agents, and music generation.
 - Check my [homepage](https://www.wzk.plus).
 - Seeking job opportunities beginning in 2027. Feel free to contact me through email (wangzhaokai [at] sjtu [dot] edu [dot] cn) or WeChat (ID: wzk_1015).
